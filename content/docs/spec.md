@@ -1,6 +1,6 @@
 ---
 title: 'Cooklang Specification & Syntax Reference'
-date: 2026-09-30T12:00:00+00:00
+date: 2026-11-30T00:00:00+00:00
 draft: false
 weight: 2
 summary: This is the specification and reference for writing a recipe in Cooklang.
@@ -24,6 +24,7 @@ summary: This is the specification and reference for writing a recipe in Cooklan
    * [Short-hand preparations](#short-hand-preparations)
    * [Referencing other recipes](#referencing-other-recipes)
    * [Optional ingredients and cookware](#optional-ingredients-and-cookware)
+   * [Ranges](#ranges)
 * [Projects Which Use Cooklang](#projects-which-use-cooklang)
 * [Syntax Highlighting](#syntax-highlighting)
 
@@ -131,13 +132,38 @@ Beyond the core language, the Cooklang ecosystem has common conventions for file
 ## Advanced
 
 ### Notes
-To include relevant background, insights, or personal anecdotes that aren't part of the cooking steps, use notes. Start a new line with `>` and add your story.
+To include relevant background, insights, or personal anecdotes that aren't part of the cooking steps, use notes. Start a new line with `>` and add your story. Applications decide whether to show notes in cooking mode, and how.
 
 ```
 > Don't burn the roux!
 
 Mash @potato{2%kg} until smooth -- alternatively, boil 'em first, then mash 'em, then stick 'em in a stew.
 ```
+
+Consecutive `>` lines make one note, and the lines are joined into one paragraph.
+
+A note can use three kinds of Markdown formatting:
+
+| You write | It means |
+| --- | --- |
+| `*text*` or `_text_` | emphasis, usually shown in italics |
+| `**text**` or `__text__` | strong emphasis, usually shown in bold |
+| `[text](destination)` | a link with the given text |
+
+```
+> **Make ahead:** the dough keeps *up to 3 days* in the fridge.
+> See the [shaping guide](https://example.com/shaping) before you start.
+
+> This filling also works in [Spinach pie](<./Spinach pie.cook>).
+```
+
+They follow the rules of [CommonMark 0.31.2](https://spec.commonmark.org/0.31.2/) for [emphasis](https://spec.commonmark.org/0.31.2/#emphasis-and-strong-emphasis) and [inline links](https://spec.commonmark.org/0.31.2/#links). A delimiter with nothing to pair with stays as written, so `*Use fine sea salt` and `* Day-old rice works best` keep their asterisk, and `_` inside a word (`tomato_sauce_v2`) is text. Formatting can continue from one line of the note to the next, but not into another note. A destination with spaces goes between `<` and `>`, and a title after the destination is ignored. Everything else from Markdown (lists, headings, code, images, HTML) is plain text, as are `@`, `#` and `~` inside a note. Formatting is read in notes only: steps, metadata, section names and the notes of ingredients and cookware are unchanged.
+
+A backslash makes the next character plain text: `2\*250 g`, `\_name\_`, `\[1\]`. Comments are removed before formatting is read, so a `--` inside a destination needs escaping too (`https://example.com/a\--b`).
+
+A parsed note is a list of text runs. Each run has a `value` and, when it applies, `strong`, `emphasis` and `link` (the destination, as written). Joining the `value` of every run gives the note's plain text, for places where formatting can't be shown, such as speech, search and notifications.
+
+A destination is untrusted input. Applications open `http:`, `https:` and `mailto:` destinations outside the recipe, and resolve a destination without a scheme (that doesn't start with `//`) like a [recipe reference](#referencing-other-recipes), opening that recipe if it is in the recipe collection. They don't follow a path that leads outside the collection, and show the text of any other link (`javascript:`, `data:`, `file:`, `//example.com`, an empty destination, or a path that doesn't resolve) as plain text. See [proposal 0022](https://github.com/cooklang/spec/blob/main/proposals/0022-note-formatting.md) for the details.
 
 ### Sections
 Some recipes are more complex than others and may include components that need to be prepared separately. In such cases, you can use the section syntax, e.g., `==Dough==`. The section name and the `=` symbols after it are optional, and the number of `=` symbols does not matter.
@@ -193,6 +219,24 @@ Top with extra @?parmesan{50%g} before serving.
 This recipe needs `parmesan 100 g`, plus `parmesan 50 g` marked as optional. Optional components scale exactly like required ones.
 
 Applications should mark optional items wherever ingredients and cookware are listed, leave optional ingredients off a shopping list unless the user chooses them (see [shopping lists]({{< ref "conventions" >}}#optional-ingredients)), and not count a missing optional ingredient as missing when matching recipes against a pantry. An optional recipe reference makes every ingredient of the referenced recipe optional.
+
+### Ranges
+
+When a recipe isn't exact, give a range: two numbers joined by a dash.
+
+```
+Crush @garlic{2-3%cloves} and fry in @olive oil{1-2%tbsp} for ~{2-3%minutes}.
+
+Add @chilli flakes{1/2-1%tsp} and simmer for ~{25-30%minutes}.
+```
+
+A range is a number, not text, so it can be scaled, added up and converted like any other quantity. Both ends must be numbers (whole numbers, decimals, fractions or mixed numbers like `1 1/2`), and the unit after `%` applies to both. Spaces around the dash are allowed, so `{2 - 3}` is the same as `{2-3}`, and so are the en dash and em dash (`{2–3}`, `{2—3}`), which phones and word processors often type in place of `-`. Anything else stays text, as before: `{2-}`, `{1-2-3}`, `{2-few}` and `{1-2 handfuls}` are text quantities.
+
+The ends are kept as written: `{3-2}` starts at 3 and ends at 2 (parsers may warn about it), and `{2-2}` stays a range.
+
+A range scales by multiplying both ends, so for twice the servings `@garlic{2-3%cloves}` becomes 4–6 cloves. A locked quantity such as `@salt{=1-2%tsp}` doesn't scale at all. When the same ingredient appears more than once, ranges add end to end and a plain number adds to both ends: `@garlic{2}` and `@garlic{1-2}` need 3–4 garlic. Amounts in different units are listed separately, as for any quantity.
+
+Applications should show a range with its unit once (`2–3 cloves`, `½–1 tsp`), and write it back with a plain `-` and no spaces. When a range is converted to another unit, the unit is picked for the lower end and the upper end is converted to the same unit. A countdown for a timer range starts at the lower end, so the cook checks early and keeps going if needed. See [conventions]({{< ref "conventions" >}}) for ranges in shopping lists and pantry matching.
 
 ## Projects Which Use Cooklang
 * [Cooklang playground](https://cooklang.github.io/cooklang-rs/)
