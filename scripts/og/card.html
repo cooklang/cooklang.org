@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Source for static/og.png (1200x630), the default social card. Render: see scripts/og/README.md -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&display=block" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0}
+body{width:1200px;height:630px;overflow:hidden;font-family:Inter,system-ui,sans-serif;color:#16161d;background:#fff;position:relative}
+.bar{position:absolute;left:0;top:0;width:1200px;height:8px;background:#e15a29}
+.brand{position:absolute;left:64px;top:62px;display:flex;align-items:center;gap:14px;font-size:32px;font-weight:700;letter-spacing:-.01em}
+.brand svg{width:46px;height:46px}
+main{position:absolute;left:64px;top:150px;width:480px;height:370px;display:flex;flex-direction:column;justify-content:center}
+h1{margin:0;font-size:62px;line-height:1.05;font-weight:800;letter-spacing:-.03em}
+p{margin:22px 0 0;font-size:24px;line-height:1.42;color:#4b5563}
+.url{position:absolute;left:64px;bottom:58px;font-size:22px;font-weight:600;color:#e15a29}
+.win{position:absolute;left:590px;top:96px;width:560px;border-radius:16px;overflow:hidden;background:#22252b;box-shadow:0 30px 60px -20px rgba(0,0,0,.35)}
+.top{height:44px;display:flex;align-items:center;gap:8px;padding:0 18px;border-bottom:1px solid rgba(255,255,255,.08)}
+.dot{width:12px;height:12px;border-radius:50%}
+.fname{margin-left:12px;font:500 15px 'JetBrains Mono',monospace;color:#9aa0a6}
+pre{margin:0;padding:22px 24px 26px;font:400 20px/1.6 'JetBrains Mono',monospace;color:#e6e6e6;white-space:pre-wrap}
+.m{color:#8b929b}.i{color:#f0883e}.c{color:#4fb3ff}.t{color:#3fcf8e}
+.ing{position:absolute;left:590px;top:466px;width:560px;display:flex;gap:8px;flex-wrap:nowrap}
+.chip{font-size:17px;font-weight:500;padding:7px 12px;white-space:nowrap;border-radius:999px;background:#fdf0ea;color:#b7461f}
+.chip.t2{background:#e8f8f0;color:#178a57}.chip.c2{background:#e7f3fd;color:#1f6fb2}
+</style></head><body>
+<div class="bar"></div>
+<div class="brand"><svg viewBox="0 0 120 120"><path d="M60 96C79.8823 96 96 79.8823 96 60H24C24 79.8823 40.1177 96 60 96Z" fill="#E15A29"/><circle cx="36" cy="36" r="8" fill="#16161D"/><circle cx="84" cy="36" r="8" fill="#16161D"/><circle cx="60" cy="32" r="8" fill="#16161D"/></svg>Cooklang</div>
+<main><h1>A recipe markup language</h1>
+<p>Plain-text recipes that cooks and computers both understand. Shopping lists, scaling and timers, from files you own.</p></main>
+<div class="url">cooklang.org</div>
+<div class="win"><div class="top"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span class="fname">Pancakes.cook</span></div>
+<pre><span class="m">---
+servings: 2
+---</span>
+Crack the <span class="i">@eggs{3}</span> into a <span class="c">#blender</span>,
+add the <span class="i">@plain flour{125%g}</span> and
+<span class="i">@milk{250%ml}</span>, and blitz until smooth.
+
+Leave to stand for <span class="t">~{15%minutes}</span>.</pre></div>
+<div class="ing"><span class="chip">eggs 3</span><span class="chip">plain flour 125 g</span><span class="chip">milk 250 ml</span><span class="chip t2">15 min</span></div>
+</body></html>
