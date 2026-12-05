@@ -16,6 +16,9 @@ Here's an honest look at the main options.
 
 [Cooklang](/) is a markup language, not an app. You write recipes as plain text files using a simple syntax that marks ingredients (`@`), cookware (`#`), and timers (`~`). Tools built around the format handle everything else.
 
+![A recipe in CookCLI's web UI with ingredients on the left and steps on the right, each step listing its ingredients](/blog/recipe-apps/cookcli-recipe.webp)
+*The same dal as a .cook file, served by CookCLI 0.42.0. Each step lists the ingredients it uses.*
+
 **Strengths:**
 - Recipes are plain text — readable, editable, version-controllable
 - No database, no server required for basic use (a [self-hosted recipe server via Docker](/blog/21-self-hosting-recipes-with-docker/) is optional, not required)
@@ -35,6 +38,9 @@ Here's an honest look at the main options.
 ## Mealie
 
 [Mealie](https://mealie.io/) is a self-hosted web application focused on recipe management and meal planning. It runs as a Docker container and provides a polished web interface. (For a deeper look, see our full [Mealie review](/blog/40-mealie-review/).)
+
+![Mealie's recipe list: a grid of recipe cards with photos and tags](/blog/recipe-apps/mealie-recipes.webp)
+*The recipe list in Mealie 3.32.0, run locally with sample recipes, December 2026.*
 
 **Strengths:**
 - Polished UI — looks good, easy to use
@@ -57,6 +63,9 @@ Here's an honest look at the main options.
 
 [KitchenOwl](https://kitchenowl.org/) is a self-hosted grocery list and recipe manager built with Flutter (frontend) and Flask (backend). It emphasizes household collaboration.
 
+![KitchenOwl at phone size: a shopping list of item tiles with icons, and a recipe page](/blog/recipe-apps/kitchenowl-phone.webp)
+*KitchenOwl 0.9.1 at phone size: the shopping list as tiles, and a recipe with "Add 9 ingredients" to the list. This is the web build; the native apps share the same Flutter interface, run locally with sample recipes, December 2026.*
+
 **Strengths:**
 - Real-time grocery list sync — everyone sees updates instantly
 - Native mobile apps (Android, iOS) that work partially offline
@@ -74,6 +83,9 @@ Here's an honest look at the main options.
 ## Tandoor Recipes
 
 [Tandoor](https://tandoor.dev/) is a feature-rich self-hosted recipe manager with advanced capabilities like nutritional tracking and meal cost calculation.
+
+![A recipe in Tandoor with photo, times, and an ingredient table beside the first step](/blog/recipe-apps/tandoor-recipe.webp)
+*A recipe in Tandoor 2.7.9, run locally with sample recipes, December 2026.*
 
 **Strengths:**
 - Powerful recipe editor with detailed ingredient tracking

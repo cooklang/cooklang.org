@@ -44,6 +44,9 @@ Once it's running, you get a mobile-friendly web UI from any browser on your net
 
 The UI is polished. The cooking mode is readable on a phone propped against a kitchen backsplash. The meal planner actually feels like a meal planner. Mealie does not feel like a project someone put on GitHub and forgot — it feels like a real consumer product. The community is large (almost 14,000 stars), issues get fixed, and the live demo at [demo.mealie.io](https://demo.mealie.io) is enough to evaluate it before committing.
 
+![A recipe page in Mealie with photo, times, ingredients and steps](/blog/recipe-apps/mealie-recipe.webp)
+*A recipe in Mealie 3.32.0, run locally with sample recipes, December 2026.*
+
 The price is your time and your hosting. The features are real.
 
 ## What Cooklang Is, On Its Own Terms
@@ -65,6 +68,9 @@ Melt @butter{1%tsp} in a #pan over low heat. Pour in the egg mixture and stir ge
 The `@`, `#`, and `~` annotations mark ingredients, cookware, and timers so software can parse the recipe. Strip them out and you have a normal recipe in plain English. The format is small enough to learn in ten minutes.
 
 The "app" layer is whatever you want it to be. [CookCLI](/cli/) gives you a command line for generating shopping lists, scaling recipes, and running a local web UI. There are [iOS and Android apps](/app/), a VS Code extension, syntax highlighting for editors, and a growing list of community tools. Your recipes sync via whatever you already use — git, Dropbox, iCloud, a USB stick.
+
+![A recipe in CookCLI's web UI with ingredients on the left and steps on the right, each step listing its ingredients](/blog/recipe-apps/cookcli-recipe.webp)
+*The same dal as a .cook file, served by CookCLI 0.42.0. Each step lists the ingredients it uses.*
 
 There is no server to maintain unless you choose to run one. There is no database. The recipes are just files.
 
