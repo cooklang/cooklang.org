@@ -50,13 +50,22 @@ This category has grown significantly. If you are comfortable with Docker and wa
 
 **Mealie** is the most popular self-hosted recipe manager, and the popularity is deserved. The UI is polished — recipe cards, a cook mode that puts each step next to its ingredients, a calendar-based meal planner. Web scraping works reliably on most major cooking sites. Multi-user support with households is solid. The API is well-documented, Home Assistant ships an integration for it, and people use it to pull data into dashboards and automate around their recipe collection.
 
+![Mealie's recipe list: a grid of recipe cards with photos and tags](/blog/recipe-apps/mealie-recipes.webp)
+*The recipe list in Mealie 3.32.0, run locally with sample recipes, December 2026.*
+
 The limitations are real. Your recipes live in a database inside a Docker volume. You cannot grep your collection. You cannot put a single recipe in Git. Without a connection to your server you have the shopping list and not much else. Releases come about every ten days and some of them change behaviour, so updating means reading the release notes. And you make the backups: Mealie does not do it automatically.
 
 Full details in the [Mealie review](/blog/40-mealie-review/).
 
 **Tandoor Recipes** is the power-user option. Nutrition and price figures calculated from the foods in a recipe, calendar export, private recipes and share links, importers for more than twenty other apps and formats. If you want maximum features and are willing to spend time on setup and configuration, Tandoor delivers. The trade-off is real complexity — its standard setup runs PostgreSQL next to the app, it has more moving parts, and a steeper learning curve. Two things to know: the licence is AGPL with a clause that forbids selling it, and the project offers a hosted version if you don't want to run it.
 
+![A recipe in Tandoor with photo, times, and an ingredient table beside the first step](/blog/recipe-apps/tandoor-recipe.webp)
+*A recipe in Tandoor 2.7.9, run locally with sample recipes, December 2026.*
+
 **KitchenOwl** takes a different emphasis: household collaboration and mobile. Built with Flutter for the frontend, it has genuinely native mobile apps rather than responsive web wrappers. Real-time shopping list sync is the headline feature — multiple people see updates instantly, which actually matters in a grocery store with spotty cell coverage. It is lighter than the others and simpler on the recipe management side, but if shared grocery lists and mobile-first design are the priority, KitchenOwl fits better than Mealie or Tandoor.
+
+![KitchenOwl at phone size: a shopping list of item tiles with icons, and a recipe page](/blog/recipe-apps/kitchenowl-phone.webp)
+*KitchenOwl 0.9.1 at phone size: the shopping list as tiles, and a recipe with "Add 9 ingredients" to the list. This is the web build; the native apps share the same Flutter interface, run locally with sample recipes, December 2026.*
 
 For a direct comparison of all three, see [Tandoor vs Mealie vs KitchenOwl](/blog/42-tandoor-vs-mealie-vs-kitchenowl/).
 

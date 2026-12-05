@@ -49,6 +49,9 @@ The feature list is unusually long:
 
 This is real depth. If you genuinely use these features, Tandoor pays for itself in capability. If you don't, you're maintaining infrastructure for software you don't fully use.
 
+![A recipe in Tandoor with photo, times, and an ingredient table beside the first step](/blog/recipe-apps/tandoor-recipe.webp)
+*A recipe in Tandoor 2.7.9, run locally with sample recipes, December 2026.*
+
 ## What Cooklang Is, On Its Own Terms
 
 [Cooklang](/docs/spec/) is a plain-text recipe format and an ecosystem of small tools around it. Not an application — a format.
@@ -68,6 +71,9 @@ Stir in @canned tomatoes{800%g} and @salt{=1%tsp}. Simmer for ~{20%minutes}.
 The `@`, `#`, and `~` annotations make ingredients, cookware, and timers machine-readable. The rest is normal English. The format takes ten minutes to learn.
 
 The "application" layer is composable. [CookCLI](/cli/) handles shopping lists, scaling, a local web UI, and shell-friendly output. [Mobile apps](/app/) read from your recipe folder. Editor plugins give you syntax highlighting, and [Cook Editor](/editor/) runs [plugins](https://plugins.cook.md) of its own. The [`.menu` format](/docs/spec/) handles meal planning at the file level.
+
+![A recipe in CookCLI's web UI with ingredients on the left and steps on the right, each step listing its ingredients](/blog/recipe-apps/cookcli-recipe.webp)
+*The same dal as a .cook file, served by CookCLI 0.42.0. Each step lists the ingredients it uses.*
 
 Cooklang deliberately does not have built-in nutrition tracking, meal cost calculation, or a permission system. Those things exist as separate concerns you wire together if you need them — or skip if you don't. The surface area is small on purpose.
 

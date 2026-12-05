@@ -37,21 +37,36 @@ The most-praised feature, and it earns the praise. Point Mealie at a recipe URL 
 
 This isn't magic — any tool that reads `application/ld+json` gets most of the work for free, and Mealie uses the same open source `recipe-scrapers` library many others do. For pages without that data it can fall back to an AI provider, if you configure one. The import workflow is smooth enough that you'll actually use it.
 
+![Mealie's recipe creation screen with a field for a recipe URL](/blog/recipe-apps/mealie-url-import.webp)
+*Importing by URL in Mealie 3.32.0, run locally with sample recipes, December 2026.*
+
 ### The UI
 
 Mealie's interface is polished. The recipe cards look good, the cooking mode is readable on a phone propped against your kitchen backsplash, and the meal planner has a proper calendar with drag-and-drop. It feels like a real consumer product, not a project someone put on GitHub and hoped for the best.
 
+![A recipe page in Mealie with photo, times, ingredients and steps](/blog/recipe-apps/mealie-recipe.webp)
+*A recipe in Mealie 3.32.0, run locally with sample recipes, December 2026.*
+
 For non-technical household members, this matters a lot. You can hand someone a URL to your Mealie instance and they'll figure it out without a tutorial.
+
+![Mealie on a phone: a recipe page and a shopping list](/blog/recipe-apps/mealie-phone.webp)
+*Mealie 3.32.0 at phone size: a recipe and the shared shopping list, run locally with sample recipes, December 2026.*
 
 ### Multi-User Households
 
 Mealie has a genuine household model. Users belong to a household, households belong to a group, and each user gets individual permissions (administrator, invite, manage the household, and so on). Meal plans and shopping lists are shared within a household. This is the use case it's built for: a family where multiple people contribute recipes, plan meals together, and need a shared shopping list. Changes other people make show up within a few seconds while the list is open.
+
+![Mealie's meal planner showing a week of days with planned dinners and a breakfast](/blog/recipe-apps/mealie-meal-planner.webp)
+*The meal planner in Mealie 3.32.0, week view, run locally with sample recipes, December 2026.*
 
 If you live alone or are the only cook, most of this goes unused. But if "multiple people in my house need to use this" is a hard requirement, Mealie has a real solution.
 
 ### The API
 
 Mealie exposes a documented REST API over everything — recipes, meal plans, shopping lists, tags, categories. If you want to automate around your recipe data, the API is there. Every instance serves its own interactive API docs at `/docs`. Home Assistant ships a Mealie integration in its core, with meal plans as calendars and shopping lists as to-do lists.
+
+![Mealie's interactive API documentation page](/blog/recipe-apps/mealie-api-docs.webp)
+*The API docs every Mealie 3.32.0 instance serves at /docs.*
 
 ## Where Mealie Can Be Frustrating
 

@@ -75,6 +75,9 @@ Mealie asks a different question: why should a company hold your family recipes 
 
 It is a web application you run yourself, usually as a Docker container on a home server or a small VPS. Everyone in the household opens it in a browser.
 
+![Mealie's recipe list: a grid of recipe cards with photos and tags](/blog/recipe-apps/mealie-recipes.webp)
+*The recipe list in Mealie 3.32.0, run locally with sample recipes, December 2026.*
+
 **What you get:**
 
 - Import from most recipe sites by pasting a URL
@@ -90,6 +93,9 @@ It is a web application you run yourself, usually as a Docker container on a hom
 If Mealie is the self-hoster's recipe manager, [KitchenOwl](https://kitchenowl.org/) is the one you set up for the whole household. It is built with Flutter (frontend) and Flask (backend), and recipes are only one part of it. It also does grocery lists, meal planning and household expenses.
 
 **Where it shines:** the shared shopping list. Everyone sees the same list, updated live. One person adds an item at home while the other ticks things off in the shop. The mobile apps keep working partly offline, which matters when the supermarket has no signal.
+
+![KitchenOwl at phone size: a shopping list of item tiles with icons, and a recipe page](/blog/recipe-apps/kitchenowl-phone.webp)
+*KitchenOwl 0.9.1 at phone size: the shopping list as tiles, and a recipe with "Add 9 ingredients" to the list. This is the web build; the native apps share the same Flutter interface, run locally with sample recipes, December 2026.*
 
 **What you get:**
 

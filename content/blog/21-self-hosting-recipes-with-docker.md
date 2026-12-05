@@ -72,7 +72,13 @@ The web interface at `http://localhost:9080` provides:
 - **Pantry tracking** — mark what you already have, and shopping lists exclude those items
 - **Mobile-friendly** — responsive layout works on phones and tablets
 
+![CookCLI's web UI listing recipe cards with photos](/blog/recipe-apps/cookcli-recipes.webp)
+*`cook server` from CookCLI 0.42.0 on a folder of six .cook files and their photos.*
+
 The web UI can also create and edit recipes, and it writes pantry and shopping-list changes to the mounted folder. By default anyone who can reach the server can make those changes. To require sign-in, add a user with `cook server user add <name>`; the CookCLI README has a section on doing that in a container.
+
+![A recipe in CookCLI's web UI with ingredients on the left and steps on the right, each step listing its ingredients](/blog/recipe-apps/cookcli-recipe.webp)
+*The same dal as a .cook file, served by CookCLI 0.42.0. Each step lists the ingredients it uses.*
 
 ## Accessing from Other Devices
 
