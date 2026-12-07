@@ -1,7 +1,7 @@
 ---
 title: "How to Double or Halve a Recipe (Without It Going Wrong)"
 date: 2026-02-28
-lastmod: 2026-11-19
+lastmod: 2026-12-07
 weight: 60
 summary: "Scaling recipes sounds like simple math until your cookies come out flat or your soup is inedibly salty. Here's why scaling fails and how to do it right."
 description: "Doubling a recipe isn't just ×2 — salt, leavening, and pan size break the math. Quick rules for scaling any recipe up or down, plus a conversion table."
@@ -52,6 +52,9 @@ US measures (1 tbsp = 3 tsp, 1 cup = 16 tbsp). For salt, spices, and leavening, 
 | 2/3 cup | 1 1/3 cups | 1/3 cup |
 | 3/4 cup | 1 1/2 cups | 6 tbsp |
 | 1 cup | 2 cups | 1/2 cup |
+| 1 1/2 cups | 3 cups | 3/4 cup |
+
+Cooking from your phone? The free [Cook app](/app/) scales any recipe up or down, and every quantity updates.
 
 The rest of this post explains each of these, then shows how a structured recipe format makes the arithmetic automatic.
 

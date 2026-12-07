@@ -1,7 +1,7 @@
 ---
 title: "Best Recipe Management Software in 2026: 9 Apps Tested & Compared"
 date: 2026-06-18
-lastmod: 2026-11-19
+lastmod: 2026-12-07
 weight: 46
 summary: "A practical guide to the best recipe management software in 2026 — from polished commercial apps like Paprika to self-hosted tools like Mealie to plain-text approaches like Cooklang. Honest about trade-offs."
 description: "The best recipe management software in 2026, compared honestly: Paprika, Mealie, Tandoor, KitchenOwl, Cooklang and more — free, paid, and self-hosted. Find your fit."
@@ -104,6 +104,8 @@ The same applies to Apple Notes and Google Docs. Use them if you have a handful 
 Most recipe management software makes leaving hard. Paprika has export but migration is imperfect. Mealie exports JSON and Tandoor exports its own format, which you can recover data from, but these are formats for backup rather than for working with recipes outside the app. If the service goes down or the project is abandoned before you export, you have a problem.
 
 Plain text does not have this problem. A `.cook` file is readable in any text editor in 2026, and it will be readable in any text editor in 2046. It has no dependencies. It does not require running an application to access. You can version-control it in Git, grep across it, move it to any tool that reads text files, and give it to someone who has never heard of Cooklang.
+
+Already have a library in Paprika, Mealie or Tandoor? [Batch import on cook.md](https://cook.md/imports/new?from=batch_import) converts the app's export file into `.cook` files in one go. It is a paid feature, part of Cook Basic; converting recipes one at a time from a link stays free.
 
 This is not a hypothetical concern. Apps in this space have shut down before. Whirlpool laid off the whole Yummly team in April 2024, and yummly.com now redirects to a KitchenAid recipes page. Evernote closed its Food app in 2015. If your recipe collection represents years of work, the format it lives in is worth thinking about.
 
