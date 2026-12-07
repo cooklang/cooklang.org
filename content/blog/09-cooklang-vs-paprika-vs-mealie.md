@@ -163,6 +163,8 @@ The best recipe manager is not the one with the most features. It is the one you
 
 All four cost nothing to try, so pick the one that matches your priorities and put five recipes into it. You will know within a week whether it fits.
 
+Paprika aside, these are open source. For Tandoor and a few smaller projects next to them, see [the best open source recipe managers](/blog/18-open-source-recipe-managers-2026/).
+
 ## Try them
 
 **Try Cooklang**: get [CookCLI](/cli/) and convert one recipe. Already have a library in Paprika or Mealie? [Batch import on cook.md](https://cook.md/imports/new?from=batch_import) converts the app's export file into `.cook` files in one go. It is a paid feature, part of Cook Basic.

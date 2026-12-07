@@ -83,7 +83,7 @@ Here's an honest look at the main options.
 
 ## Tandoor Recipes
 
-[Tandoor](https://tandoor.dev/) is a feature-rich self-hosted recipe manager with advanced capabilities like nutritional tracking and meal cost calculation.
+[Tandoor](https://tandoor.dev/) is a feature-rich self-hosted recipe manager with advanced capabilities like nutritional tracking and meal cost calculation. (For the three self-hosted apps category by category, see [Tandoor vs Mealie vs KitchenOwl](/blog/42-tandoor-vs-mealie-vs-kitchenowl/).)
 
 ![A recipe in Tandoor with photo, times, and an ingredient table beside the first step](/blog/recipe-apps/tandoor-recipe.webp)
 *A recipe in Tandoor 2.7.9, run locally with sample recipes, December 2026.*
@@ -113,7 +113,7 @@ If you'd rather not run it yourself, the project also offers a hosted version wi
 
 **[Grocy](https://grocy.info/)** — Not strictly a recipe manager — it's a household management system that includes recipes alongside inventory tracking, chore management, and battery tracking. If you want to manage your entire household, not just recipes, Grocy covers more ground.
 
-**[Paprika](https://www.paprikaapp.com/)** — Not open source, but worth mentioning because it's the commercial benchmark. Excellent web scraping, polished UX, works offline. Paprika 4, out since November 2026, is free to download, with an optional Premium subscription at an introductory $14.99 a year; people who bought an earlier version get a free upgrade to the standard version. If you don't care about open source and want something that works immediately, Paprika is hard to beat. (Weighing it against a plain-text plus AI approach? See [Paprika vs Cook](https://cook.md/blog/paprika-vs-cook).)
+**[Paprika](https://www.paprikaapp.com/)** — Not open source, but worth mentioning because it's the commercial benchmark. Excellent web scraping, polished UX, works offline. Paprika 4, out since November 2026, is free to download, with an optional Premium subscription at an introductory $14.99 a year; people who bought an earlier version get a free upgrade to the standard version. If you don't care about open source and want something that works immediately, Paprika is hard to beat. (Weighing it against a plain-text plus AI approach? See [Paprika vs Cook](https://cook.md/blog/paprika-vs-cook). For Paprika next to the open source apps, see [Mealie vs Paprika vs KitchenOwl vs Cooklang](/blog/09-cooklang-vs-paprika-vs-mealie/).)
 
 ## How to Choose
 

@@ -1,7 +1,7 @@
 ---
 title: "Mealie Review 2026: Honest Pros, Cons & Who It's For"
 date: 2026-03-24
-lastmod: 2026-11-19
+lastmod: 2026-12-07
 weight: 45
 summary: "Mealie is one of the most popular self-hosted recipe managers. Here's an honest look at what it does well, where it falls short, and who it's actually for — from someone who builds a different kind of recipe tool."
 description: "An honest Mealie review for 2026 — real pros and cons of the self-hosted recipe manager, where it frustrates, and who should pick it (or Cooklang instead)."
@@ -152,7 +152,7 @@ These are different philosophies, not a ranking. Mealie is excellent at what it 
 
 ---
 
-For a side-by-side of Mealie vs Paprika vs Cooklang across more criteria, see [the full comparison](/blog/09-cooklang-vs-paprika-vs-mealie/).
+For a side-by-side of Mealie vs Paprika vs Cooklang across more criteria, see [the full comparison](/blog/09-cooklang-vs-paprika-vs-mealie/). If Mealie is not quite it, the roundup of [open source recipe managers](/blog/18-open-source-recipe-managers-2026/) sets it beside Tandoor, KitchenOwl and Cooklang.
 
 If you want to try Cooklang, the [getting started guide](/docs/getting-started/) takes about five minutes.
 
