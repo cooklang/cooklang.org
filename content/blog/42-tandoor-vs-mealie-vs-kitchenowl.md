@@ -1,7 +1,7 @@
 ---
 title: "Tandoor vs Mealie vs KitchenOwl: Choosing a Self-Hosted Recipe Manager in 2026"
 date: 2026-03-24
-lastmod: 2026-11-19
+lastmod: 2026-12-07
 weight: 44
 summary: "An honest comparison of three popular self-hosted recipe managers — Tandoor, Mealie, and KitchenOwl. Setup complexity, UI, recipe import, meal planning, mobile experience, and data portability."
 description: "Tandoor vs Mealie vs KitchenOwl, compared honestly: setup, UI, recipe import, meal planning, mobile, and data portability. Pick the right self-hosted recipe manager."
@@ -163,6 +163,6 @@ The trade-off is real: no multi-user dashboard, no polished web interface for no
 
 Already have a library in Mealie or Tandoor? [Batch import on cook.md](https://cook.md/imports/new?from=batch_import) converts either app's ZIP export into `.cook` files in one go. It is a paid feature, part of Cook Basic; converting recipes one at a time from a link stays free.
 
-For a broader comparison that includes Cooklang alongside Mealie, KitchenOwl, and Paprika, see the [full recipe manager comparison](/blog/09-cooklang-vs-paprika-vs-mealie/). If Cooklang's approach sounds interesting, the [getting started guide](/docs/getting-started/) is a five-minute read.
+For a broader comparison that includes Cooklang alongside Mealie, KitchenOwl, and Paprika, see the [full recipe manager comparison](/blog/09-cooklang-vs-paprika-vs-mealie/). For a wider list of [open source, self-hosted recipe managers](/blog/18-open-source-recipe-managers-2026/), with a few smaller projects next to these three, see the roundup. If Cooklang's approach sounds interesting, the [getting started guide](/docs/getting-started/) is a five-minute read.
 
 -Alex
