@@ -1,7 +1,7 @@
 ---
 title: "The Best Open Source Recipe Managers in 2026"
 date: 2026-02-25
-lastmod: 2026-11-11
+lastmod: 2026-12-07
 weight: 60
 summary: "A practical comparison of the best open source recipe managers — Cooklang, Mealie, KitchenOwl, Tandoor, and more. What each does well, where they fall short, and which one fits your workflow."
 description: "Comparing the best open source recipe managers in 2026: Mealie, KitchenOwl, Tandoor, Cooklang, and more. Honest look at features, self-hosting, and which fits your workflow."
@@ -30,6 +30,7 @@ Here's an honest look at the main options.
 
 **Limitations:**
 - Importing from websites goes through a converter, not a scraper on your own server: [Cookify](https://cook.md/cookifies/new) is hosted and free for recipe sites, and [CookCLI](/cli/)'s `import` command does it locally with an OpenAI API key
+- Moving a whole library over from Mealie or Tandoor is a paid step: [batch import on cook.md](https://cook.md/imports/new?from=batch_import) converts either app's ZIP export into `.cook` files in one go, as part of Cook Basic
 - No multi-user access control — it's files, so permissions are filesystem-level
 - You work with files. The editor and the apps soften that, but the full power still sits in a text editor and the command line
 

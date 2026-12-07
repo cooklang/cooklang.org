@@ -1,7 +1,7 @@
 ---
 title: "Mealie vs Paprika vs KitchenOwl vs Cooklang: Recipe Manager Comparison (2026)"
 date: 2025-01-04
-lastmod: 2026-11-19
+lastmod: 2026-12-07
 weight: 90
 summary: "Comparing four popular recipe management solutions — the open-source self-hosted Mealie, the polished commercial Paprika, the household-friendly KitchenOwl, and the plain-text Cooklang. An honest look at what each does best and which fits your cooking workflow."
 description: "Mealie vs Paprika vs KitchenOwl vs Cooklang, compared honestly (2026). What each recipe manager does best — self-hosted, commercial, or plain-text."
@@ -165,7 +165,7 @@ All four cost nothing to try, so pick the one that matches your priorities and p
 
 ## Try them
 
-**Try Cooklang**: get [CookCLI](/cli/) and convert one recipe.
+**Try Cooklang**: get [CookCLI](/cli/) and convert one recipe. Already have a library in Paprika or Mealie? [Batch import on cook.md](https://cook.md/imports/new?from=batch_import) converts the app's export file into `.cook` files in one go. It is a paid feature, part of Cook Basic.
 
 **Try Paprika**: download Paprika 4 and save a few of your favourite online recipes. The free version has no time limit and holds up to 50.
 
