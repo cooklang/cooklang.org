@@ -1,0 +1,33 @@
+{{- /* Seasonal strip at the top of the home page. To reuse it: change $id (a new id
+       brings it back for people who closed the last one), $until, the link and the text.
+       It starts hidden and the script shows it, so someone who closed it never sees it
+       flash, and it goes away on $until without a deploy. */ -}}
+{{- $id := "christmas-dinner-2026" -}}
+{{- $until := "2026-12-27T00:00:00" -}}
+<aside id="home-banner" class="bg-orange-700 text-white" aria-label="Announcement" data-pagefind-ignore hidden>
+  <div class="container mx-auto px-4 flex items-center gap-2">
+    <a href="/guides/christmas-dinner/" class="plausible-event-name=Home+Banner+Click group flex-1 py-3 text-center text-sm sm:text-base">
+      <span aria-hidden="true">🎄</span>
+      <strong class="font-semibold">Christmas dinner is a recipe of recipes.</strong>
+      <span class="underline underline-offset-2 group-hover:no-underline">Plan it in one text file&nbsp;→</span>
+    </a>
+    <button type="button" class="shrink-0 -mr-2 p-3 rounded-md hover:bg-white/15 cursor-pointer" aria-label="Close this announcement">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+  </div>
+</aside>
+<script>
+(function () {
+  var KEY = 'home-banner-closed', ID = {{ $id }};
+  var banner = document.getElementById('home-banner');
+  var closed = null;
+  try { closed = localStorage.getItem(KEY); } catch (e) {}
+  if (closed === ID || new Date() >= new Date({{ $until }})) return;
+  banner.hidden = false;
+  banner.querySelector('button').addEventListener('click', function () {
+    banner.hidden = true;
+    try { localStorage.setItem(KEY, ID); } catch (e) {}
+    if (window.plausible) window.plausible('Home Banner Close');
+  });
+})();
+</script>

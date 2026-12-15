@@ -6,7 +6,7 @@ group: everyday
 tools: [any text editor, CookCLI, Cook Editor, cook server]
 ---
 
-A meal plan in Cooklang is a `.menu` file: a plain-text file that names the recipes you intend to cook, grouped by day. Because it is just another Cooklang file, every tool that understands recipes understands plans too. The payoff is one command that turns the whole week into a shopping list, with the pantry subtracted and everything scaled to the number of people you are feeding.
+A meal plan in Cooklang is a `.menu` file: a plain-text file that names the recipes you intend to cook, grouped by day. Because it is just another Cooklang file, every tool that understands recipes understands plans too. The payoff is one command that turns the whole week into a shopping list, with the pantry subtracted and each recipe scaled to the number of people you are feeding.
 
 ## What you need
 
@@ -66,7 +66,7 @@ Snacks: \
 
 Reading it line by line:
 
-- **`servings: 2`** in the front matter says how many people the plan feeds. Referenced recipes are scaled to match (see below).
+- **`servings: 2`** in the front matter says how many people the plan is for. It does not scale the recipes: the braces after each reference do that (see below).
 - **`==Saturday (2026-03-07)==`** is a section, one per day. The date in parentheses is optional but worth adding: apps that recognise it can jump straight to today's meals. Any section name works, so `==Day 1==` or `==Batch prep==` are fine too.
 - **`@./lamb-chops{}`** is a recipe reference. The path is relative to the recipe folder root, without the `.cook` extension, and can go into sub-folders: `@./Breakfast/Easy Pancakes{}`.
 - **`@oats{1%cup}`** is an ordinary ingredient. Use these for things that do not need a recipe. They land on the shopping list like any other ingredient.
@@ -110,7 +110,7 @@ Ingredients:
   oats                   1 c
 ```
 
-A reference that does not resolve shows up as a warning. `cook doctor validate` checks every reference in the folder at once.
+A misspelled path is easy to miss here, because it is listed like any other recipe. `cook shopping-list` stops with `Recipe not found` and names it, and `cook doctor validate` checks every reference in the folder at once.
 
 ## 3. Shop for the whole week in one command
 
@@ -192,6 +192,7 @@ Dinner: \
 
 ## See also
 
+- [Christmas Dinner from the Command Line](/guides/christmas-dinner/): the same idea for one big meal over two days
 - [Shopping Lists](/guides/shopping/): what happens to the plan at the shop
 - [Pantry Management](/guides/pantry/): keep the list short
 - [Menu files](/docs/conventions/#menu-files) in the conventions: the format in detail
