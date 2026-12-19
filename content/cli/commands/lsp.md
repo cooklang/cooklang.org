@@ -41,24 +41,10 @@ Manual configuration in `settings.json`:
 
 ### Neovim
 
-Using [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig):
+Using [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) with Neovim 0.11+:
 
 ```lua
-local lspconfig = require('lspconfig')
-local configs = require('lspconfig.configs')
-
-if not configs.cooklang then
-  configs.cooklang = {
-    default_config = {
-      cmd = { 'cook', 'lsp' },
-      filetypes = { 'cooklang' },
-      root_dir = lspconfig.util.root_pattern('.git', 'config'),
-      settings = {},
-    },
-  }
-end
-
-lspconfig.cooklang.setup{}
+vim.lsp.enable("cook")
 ```
 
 ### Vim with CoC
