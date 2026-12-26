@@ -20,14 +20,14 @@ document.addEventListener('DOMContentLoaded', function() {
 // Carry the campaign tag of a link that led here (?utm_source=…) on to our own
 // links, so that cook.md can count what an ad or a newsletter brought. The tag
 // travels in the addresses only: nothing is stored in the browser.
-document.addEventListener('DOMContentLoaded', function() {
+(function() {
   const here = new URLSearchParams(window.location.search);
   if (!here.get('utm_source')) return;
 
   const tags = ['utm_source', 'utm_medium', 'utm_campaign'].filter(function(tag) { return here.get(tag); });
   const hosts = [window.location.hostname, 'cooklang.org', 'cook.md'];
 
-  Array.from(document.links).forEach(function(link) {
+  function carryTag(link) {
     if (!/^https?:$/.test(link.protocol) || !hosts.includes(link.hostname)) return;
     // "#section" on this page, and "https://cook.md/https://…", where the rest
     // of the address is a recipe to convert.
@@ -38,5 +38,17 @@ document.addEventListener('DOMContentLoaded', function() {
 
     tags.forEach(function(tag) { url.searchParams.set(tag, here.get(tag)); });
     link.href = url.href;
+  }
+
+  document.addEventListener('DOMContentLoaded', function() {
+    Array.from(document.links).forEach(carryTag);
   });
-});
+
+  // Links added later, such as search results.
+  ['click', 'auxclick'].forEach(function(type) {
+    document.addEventListener(type, function(event) {
+      const link = event.target.closest && event.target.closest('a[href]');
+      if (link) carryTag(link);
+    }, true);
+  });
+})();
