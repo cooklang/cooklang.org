@@ -30,11 +30,13 @@ Here's an honest look at the main options.
 
 **Limitations:**
 - Importing from websites goes through a converter, not a scraper on your own server: [Cookify](https://cook.md/cookifies/new) is hosted and free for recipe sites, and [CookCLI](/cli/)'s `import` command does it locally with an OpenAI API key
-- Moving a whole library over from Mealie or Tandoor is a paid step: [batch import on cook.md](https://cook.md/imports/new?from=batch_import) converts either app's ZIP export into `.cook` files in one go, as part of Cook Basic
+- Moving a whole library over from Mealie or Tandoor is a paid step: batch import on cook.md, part of Cook Basic, converts either app's ZIP export into `.cook` files in one go
 - No multi-user access control — it's files, so permissions are filesystem-level
 - You work with files. The editor and the apps soften that, but the full power still sits in a text editor and the command line
 
 **Best for:** Developers, plain-text enthusiasts, people who want total control over their data with zero dependencies.
+
+{{< import-callout apps="Mealie or Tandoor" post="open-source" >}}
 
 ## Mealie
 

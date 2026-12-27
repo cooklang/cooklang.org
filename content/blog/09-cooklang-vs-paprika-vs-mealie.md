@@ -69,6 +69,8 @@ Earlier versions were bought separately for each platform. Paprika 4, out since 
 
 If you're weighing Paprika specifically against an own-your-data approach with AI meal planning, there's a focused head-to-head in [Paprika vs Cook](https://cook.md/blog/paprika-vs-cook).
 
+{{< import-callout apps="Paprika or Mealie" post="paprika-mealie" >}}
+
 ### Mealie: the self-hosted web app
 
 Mealie asks a different question: why should a company hold your family recipes at all? (We take a closer look in our full [Mealie review](/blog/40-mealie-review/).)

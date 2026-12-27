@@ -68,6 +68,8 @@ Mealie exposes a documented REST API over everything — recipes, meal plans, sh
 ![Mealie's interactive API documentation page](/blog/recipe-apps/mealie-api-docs.webp)
 *The API docs every Mealie 3.32.0 instance serves at /docs.*
 
+{{< import-callout apps="Mealie" post="mealie-review" >}}
+
 ## Where Mealie Can Be Frustrating
 
 ### Docker Is Required
