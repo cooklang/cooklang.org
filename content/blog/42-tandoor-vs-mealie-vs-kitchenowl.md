@@ -55,6 +55,8 @@ All three import from a URL — paste a link to a recipe page, and the app parse
 
 The difference is in moving a collection from another app. Tandoor has importers for more than twenty apps and formats, including Mealie, Paprika, Nextcloud Cookbook and Cooklang. Mealie has a shorter list of migrations from other apps. KitchenOwl only imports its own JSON export.
 
+{{< import-callout apps="Mealie or Tandoor" post="tandoor-mealie" >}}
+
 ### Meal Planning
 
 All three include a calendar-based meal planner. You assign recipes to days, generate a shopping list from the plan.

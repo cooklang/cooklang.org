@@ -1,0 +1,15 @@
+{{- /* Offer to bring a recipe library over from another app. Used in the comparison posts.
+  apps: the apps this post is about, e.g. "Mealie or Tandoor"
+  post: short name that ends up in the link, so clicks can be told apart per post
+  The import page itself lists all supported apps and the current price. */ -}}
+<div class="not-prose my-8 rounded-xl border border-cooklang-gray-200 bg-cooklang-gray-50 p-6">
+  <p class="text-lg font-semibold text-cooklang-gray-900 mb-1">Already have recipes in {{ .Get "apps" }}?</p>
+  <p class="text-cooklang-gray-600 mb-4">
+    Upload the export file from your old app and get your whole library back as plain-text files you own.
+    They open in the free Cook app, and in any text editor.
+  </p>
+  <a href="https://cook.md/imports/new?from=batch_import&amp;post={{ .Get "post" }}" class="btn btn-primary justify-center text-sm">Bring my recipes →</a>
+  <p class="text-sm text-cooklang-gray-600 mt-3">
+    Free for 7 days, then €4.99 a month. Cancel anytime.
+  </p>
+</div>

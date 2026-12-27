@@ -30,6 +30,8 @@ Before evaluating any specific app, it helps to know what questions to ask.
 
 **Platform support.** iOS, Android, web, desktop — where do you actually cook from? An app with no mobile support fails in the kitchen. An app with no desktop means recipe entry is tedious.
 
+{{< import-callout apps="Paprika, CopyMeThat or Mealie" post="best-software" >}}
+
 ## The Main Categories
 
 ### Cloud and Commercial Apps
